@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity2"
+    android:background="#FFFBE7"
+    >
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="35dp"
+        android:text="선택을 시작하시겠습니까?" />
+    <Switch
+        android:id="@+id/sw"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="시작함" />
+
+    <LinearLayout
+        android:id="@+id/ll"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="invisible"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tv2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="제일 귀여운 쫑이는? 🐶🤎" />
+        <RadioGroup
+            android:id="@+id/rgdog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/puddle1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="아련쫑🥺"/>
+
+            <RadioButton
+                android:id="@+id/puddle2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="싸움쫑👊"/>
+
+            <RadioButton
+                android:id="@+id/puddle3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="혓바닥쫑👅"/>
+        </RadioGroup>
+
+        <ImageView
+            android:id="@+id/imgv"
+            android:layout_width="400dp"
+            android:layout_height="400dp" />
+        <Button
+            android:id="@+id/btn_finish"
+            android:backgroundTint="#E2DEB8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="종료"/>
+        <Button
+            android:id="@+id/btn_first"
+            android:backgroundTint="#E2DEB8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="처음으로"/>
+    </LinearLayout>
+
+
+
+</LinearLayout>
